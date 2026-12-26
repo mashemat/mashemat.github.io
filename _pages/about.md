@@ -66,15 +66,13 @@ Living, studying, and working in different countries has significantly shaped my
 
 I believe that curiosity, openness, and continuous learning are equally important in science and in life.
 
-Photography allows me to capture meaningful moments, beautiful landscapes, and memorable experiences throughout my journeys. I enjoy sharing some of these moments through my Instagram page.
+Photography allows me to capture meaningful moments, beautiful landscapes, and memorable experiences throughout my journeys. I enjoy sharing some of these moments through my [Instagram](https://www.instagram.com/travel_world_wide_wise/) page.
 
 ## Moments & Travels
 
 A collection of places, people, cultures, and memorable experiences from my journeys around the world.
 
 Every journey offers a new perspective, every encounter an opportunity to learn, and every experience a chance to grow.
-
-Beyond research, one of my greatest passions is traveling. Exploring new places allows me to connect with diverse cultures and gain insights into different traditions and ways of thinking. Each journey broadens my horizons and deepens my appreciation for global diversity. You can follow my travels and adventures on my [Instagram](https://www.instagram.com/travel_world_wide_wise/) page, where I share photos and stories from around the world.
 
 
 <h2 style="text-align:center;">Moments & Travels</h2>
