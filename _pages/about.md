@@ -50,16 +50,7 @@ I strongly believe that scientific progress thrives on international collaborati
 
 Throughout my academic and professional journey, I have actively sought opportunities to engage with leading universities, research institutions, and industrial research teams around the world.
 
-I have had the opportunity to visit, conduct research at, or collaborate with several internationally recognized institutions, including:
-
-- École Polytechnique Fédérale de Lausanne (EPFL), Switzerland
-- University of Oxford, United Kingdom
-- ETH Zurich, Switzerland
-- Stanford University, United States
-- University of California, Berkeley (UC Berkeley), United States
-- University of California, Los Angeles (UCLA), United States
-- University of California, Davis (UC Davis), United States
-- Purdue University, United States
+I have had the opportunity to visit, conduct research at, or collaborate with several internationally recognized institutions, including École Polytechnique Fédérale de Lausanne (EPFL), Switzerland, University of Oxford, United Kingdom, ETH Zurich, Switzerland, Stanford University, United States, University of California, Berkeley (UC Berkeley), United States, University of California, Los, Angeles (UCLA), United States, University of California, Davis (UC Davis), United States, Purdue University, United States.
 
 These experiences have broadened my scientific perspective, exposed me to diverse research environments, and strengthened my appreciation for international collaboration and cultural diversity.
 
