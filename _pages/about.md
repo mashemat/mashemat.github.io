@@ -9,7 +9,11 @@ I am a computer systems researcher and engineer specializing in high-performance
 
 I received my M.Sc. in Computer and Communication Network Engineering and my Ph.D. in Computer Science from Politecnico di Torino, Italy. My doctoral research focused on high-performance communication and distributed memory systems and was recognized with the Best PhD Dissertation Award and two PhD Quality Awards.
 
-Throughout my professional journey, I have worked across academia and industry, including UiT – The Arctic University of Norway, Simula Research Laboratory, and Cisco Systems. These experiences have enabled me to bridge fundamental research with practical engineering and technological innovation. You can find my full CV [here](/assets/resume.pdf).
+Throughout my professional journey, I have worked across academia and industry, including UiT – The Arctic University of Norway, Simula Research Laboratory, and Cisco Systems. These experiences have enabled me to bridge fundamental research with practical engineering and technological innovation. You can find my full CV [here](/assets/resume.pdf). The infographic below provides a visual overview of my technical expertise, core specializations, and selected research projects.
+
+<p align="center">
+  <img src="/assets/images/technical.png" alt="Technical Expertise" width="550">
+</p>
 
 I am particularly interested in understanding how hardware architectures, communication technologies, memory systems, operating systems, and system software influence the performance, efficiency, and scalability of emerging computing and AI workloads.
 
@@ -24,11 +28,7 @@ My research interests encompass the following interconnected areas:
 - **Distributed AI Training and Inference:** Communication optimization, collective operations, and hardware–software co-design for scalable AI systems.
 - **Network Monitoring and Performance Engineering:** Performance characterization, network telemetry, congestion management, and system optimization.
 
-My broader research vision is to bridge hardware and software through cross-layer optimization, enabling the next generation of high-performance computing and artificial intelligence systems. The infographic below provides a visual overview of my technical expertise, core specializations, and selected research projects.
-
-<p align="center">
-  <img src="/assets/images/technical.png" alt="Technical Expertise" width="550">
-</p>
+My broader research vision is to bridge hardware and software through cross-layer optimization, enabling the next generation of high-performance computing and artificial intelligence systems. 
 
 
 ## Teaching and Student Supervision
