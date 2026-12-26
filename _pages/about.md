@@ -3,8 +3,6 @@ permalink: /about/
 title: "About"
 ---
 
-# About Me
-
 I am a computer systems researcher and engineer specializing in high-performance computing (HPC), distributed systems, advanced interconnects, and AI infrastructure. My research lies at the intersection of hardware, system software, and artificial intelligence, with the objective of developing efficient, scalable, and intelligent computing systems.
 
 I received my M.Sc. in Computer and Communication Network Engineering and my Ph.D. in Computer Science from Politecnico di Torino, Italy. My doctoral research focused on high-performance communication and distributed memory systems and was recognized with the Best PhD Dissertation Award and two PhD Quality Awards.
