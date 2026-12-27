@@ -72,9 +72,6 @@ A collection of places, people, cultures, and memorable experiences from my jour
 
 Every journey offers a new perspective, every encounter an opportunity to learn, and every experience a chance to grow.
 
-
-<h2 style="text-align:center;">Moments & Travels</h2>
-
 <div style="
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
