@@ -1,3 +1,4 @@
+
 ---
 permalink: /about/
 title: "About"
@@ -8,7 +9,6 @@ I am a computer systems researcher and engineer specializing in high-performance
 I received my M.Sc. in Computer and Communication Network Engineering and my Ph.D. in Computer Science from Politecnico di Torino, Italy. My doctoral research focused on high-performance communication and distributed memory systems and was recognized with the Best PhD Dissertation Award and two PhD Quality Awards.
 
 Throughout my professional journey, I have worked across academia and industry, including UiT – The Arctic University of Norway, Simula Research Laboratory, and Cisco Systems. These experiences have enabled me to bridge fundamental research with practical engineering and technological innovation. You can find my full CV [here](/assets/resume.pdf).
-
 
 I am particularly interested in understanding how hardware architectures, communication technologies, memory systems, operating systems, and system software influence the performance, efficiency, and scalability of emerging computing and AI workloads.
 
@@ -23,7 +23,7 @@ My research interests encompass the following interconnected areas:
 - **Distributed AI Training and Inference:** Communication optimization, collective operations, and hardware–software co-design for scalable AI systems.
 - **Network Monitoring and Performance Engineering:** Performance characterization, network telemetry, congestion management, and system optimization.
 
-My broader research vision is to bridge hardware and software through cross-layer optimization, enabling the next generation of high-performance computing and artificial intelligence systems. 
+My broader research vision is to bridge hardware and software through cross-layer optimization, enabling the next generation of high-performance computing and artificial intelligence systems.
 
 ## International Research Engagement
 
@@ -47,14 +47,7 @@ Living, studying, and working in different countries has significantly shaped my
 
 I believe that curiosity, openness, and continuous learning are equally important in science and in life. I enjoy sharing some of these moments through my [Instagram](https://www.instagram.com/travel_world_wide_wise/) page. A collection of places, people, cultures, and memorable experiences from my journeys around the world.
 
-
-<div style="
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
-  gap: 16px;
-  max-width: 1000px;
-  margin: 30px auto;
-">
+<div class="about-gallery">
   <img src="/assets/images/1.jpeg" alt="Photo 1" class="about-photo" />
   <img src="/assets/images/2.jpeg" alt="Photo 2" class="about-photo" />
   <img src="/assets/images/3.jpeg" alt="Photo 3" class="about-photo" />
@@ -66,11 +59,61 @@ I believe that curiosity, openness, and continuous learning are equally importan
 </div>
 
 <style>
+  /* Paragraph formatting */
+  .page__content p {
+    text-align: justify;
+    hyphens: auto;
+    line-height: 1.7;
+    margin-bottom: 1.2em;
+  }
+
+  /* Research interests */
+  .page__content li {
+    text-align: justify;
+    hyphens: auto;
+    line-height: 1.6;
+    margin-bottom: 0.6em;
+  }
+
+  /* Section headings */
+  .page__content h2 {
+    margin-top: 1.8em;
+    margin-bottom: 0.8em;
+  }
+
+  /* Photo gallery */
+  .about-gallery {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 16px;
+    max-width: 1000px;
+    margin: 30px auto;
+  }
+
+  /* Consistent photo dimensions */
   .about-photo {
+    display: block;
     width: 100%;
-    height: 220px;          /* SAME height for all photos */
-    object-fit: cover;     /* Crops nicely without distortion */
-    border-radius: 10px;   /* Optional: modern rounded corners */
+    height: 220px;
+    object-fit: cover;
+    border-radius: 10px;
+  }
+
+  /* Mobile responsiveness */
+  @media (max-width: 600px) {
+    .page__content p,
+    .page__content li {
+      text-align: left;
+      line-height: 1.6;
+    }
+
+    .about-gallery {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 10px;
+    }
+
+    .about-photo {
+      height: 160px;
+    }
   }
 </style>
-
