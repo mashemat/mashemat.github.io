@@ -8,7 +8,7 @@ I am a computer systems researcher and engineer specializing in high-performance
 
 I received my M.Sc. in Computer and Communication Network Engineering and my Ph.D. in Computer Science from Politecnico di Torino, Italy. My doctoral research focused on high-performance communication and distributed memory systems and was recognized with the Best PhD Dissertation Award and two PhD Quality Awards.
 
-Throughout my professional journey, I have worked across academia and industry, including UiT – The Arctic University of Norway, Simula Research Laboratory, and Cisco Systems. These experiences have enabled me to bridge fundamental research with practical engineering and technological innovation. You can find my full CV [here](/assets/resume.pdf).
+Throughout my professional journey, I have worked across academia and industry, including The Arctic University of Norway (UiT), Simula Research Laboratory, and Cisco Systems. These experiences have enabled me to bridge fundamental research with practical engineering and technological innovation. You can find my full CV [here](/assets/resume.pdf).
 
 I am particularly interested in understanding how hardware architectures, communication technologies, memory systems, operating systems, and system software influence the performance, efficiency, and scalability of emerging computing and AI workloads.
 
