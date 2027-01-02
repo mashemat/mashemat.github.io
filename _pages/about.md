@@ -25,23 +25,6 @@ My research interests encompass the following interconnected areas:
 
 My broader research vision is to bridge hardware and software through cross-layer optimization, enabling the next generation of high-performance computing and artificial intelligence systems. 
 
-
-## Teaching and Student Supervision
-
-Beyond research, I am passionate about teaching, mentoring, and student supervision. I believe that effective computer science education should combine theoretical foundations with practical experimentation, encouraging students to understand not only how technologies work but also why they are designed in particular ways.
-
-My teaching experience includes operating systems, system programming, Linux, computer networking, and system administration. I have delivered more than 1,000 hours of technical training to university students and industry professionals.
-
-I have also supervised students on research projects involving computer systems, networking, embedded systems, machine learning, and high-performance computing.
-
-## Community and Scientific Engagement
-
-I am the founder of **COM4AI (Communication for AI)**, an initiative dedicated to connecting researchers, engineers, students, and industry professionals working on communication technologies and AI infrastructure.
-
-Through COM4AI, I aim to facilitate knowledge exchange, promote academic–industry collaboration, and make emerging research and technologies more accessible to the broader scientific and engineering community.
-
-I believe that building strong scientific communities is an essential part of advancing research and transforming innovative ideas into practical solutions.
-
 ## International Research Engagement
 
 I strongly believe that scientific progress thrives on international collaboration, interdisciplinary research, and the exchange of ideas.
@@ -62,15 +45,8 @@ For me, traveling is more than discovering new destinations. It is an opportunit
 
 Living, studying, and working in different countries has significantly shaped my personal and professional perspectives. These experiences have taught me the importance of adaptability, independence, openness, and embracing new challenges.
 
-I believe that curiosity, openness, and continuous learning are equally important in science and in life.
+I believe that curiosity, openness, and continuous learning are equally important in science and in life. I enjoy sharing some of these moments through my [Instagram](https://www.instagram.com/travel_world_wide_wise/) page. A collection of places, people, cultures, and memorable experiences from my journeys around the world.
 
-Photography allows me to capture meaningful moments, beautiful landscapes, and memorable experiences throughout my journeys. I enjoy sharing some of these moments through my [Instagram](https://www.instagram.com/travel_world_wide_wise/) page.
-
-## Moments & Travels
-
-A collection of places, people, cultures, and memorable experiences from my journeys around the world.
-
-Every journey offers a new perspective, every encounter an opportunity to learn, and every experience a chance to grow.
 
 <div style="
   display: grid;
